@@ -1,0 +1,10 @@
+{
+  "titulo": "La multa de 91.250 dólares por un alquiler de 100 años",
+  "fecha": "1 de enero de 2000",
+  "lugar": "Colonie, Nueva York (Estados Unidos)",
+  "categoria": "Fallo real",
+  "anecdota": "Al devolver la película The General's Daughter el día de Año Nuevo de 2000, un cliente recibió un recibo con una multa de 91.250 dólares. El programa del videoclub leyó el año «00» como 1900 y calculó un retraso de 100 años, aunque el dueño anuló el cobro al momento.",
+  "importancia": "Muestra cómo un detalle aparentemente pequeño —guardar el año con solo dos cifras— podía alterar cálculos de plazos y cobros en el software cotidiano, y por qué conviene validar las fechas completas y sus casos límite.",
+  "fuente": "Reuters / CNET / The Guardian (cobertura de fallos del Efecto 2000, enero de 2000)",
+  "autor": "m4iaaaa"
+}
