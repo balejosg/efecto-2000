@@ -1,0 +1,10 @@
+﻿{
+  "titulo": "El fallo del cribado prenatal en el hospital de Sheffield",
+  "fecha": "Enero a mayo de 2000",
+  "lugar": "Sheffield, Reino Unido",
+  "categoria": "Fallo real",
+  "anecdota": "El 4 de enero de 2000, un error del Efecto 2000 en el sistema informático PathLAN del Hospital General del Norte de Sheffield —que procesaba pruebas prenatales de nueve hospitales de la región— empezó a calcular mal la edad de las mujeres embarazadas a partir de su fecha de nacimiento. Como la edad materna es un dato fundamental para estimar el riesgo de síndrome de Down en los análisis de sangre, el programa generó informes equivocados durante casi cuatro meses sin que nadie notara la anomalía. El fallo no se descubrió hasta una auditoría rutinaria el 24 de mayo de 2000, cuando 154 pacientes ya habían recibido resultados falsos de bajo riesgo, lo que tuvo consecuencias graves en varios embarazos por diagnósticos erróneos o tardíos. Una investigación oficial del NHS publicada en septiembre de 2001 concluyó que fue «un error sencillo que nunca debió ocurrir» y señaló que el exceso de confianza en un software que llevaba diez años funcionando hizo pasar por alto las señales de alerta.",
+  "importancia": "Demuestra que un pequeño error con las fechas en software crítico puede pasar meses desapercibido si no hay comprobaciones automáticas, provocando consecuencias graves en la vida real.",
+  "fuente": "The Guardian y The Independent (informe oficial de investigación del NHS británico, septiembre de 2001)",
+  "autor": "eder91818-ship-it"
+}
