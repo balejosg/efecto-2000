@@ -1,0 +1,10 @@
+{
+  "titulo": "Las máquinas validadoras de billetes de autobús fallan en Australia",
+  "fecha": "1 de enero de 2000",
+  "lugar": "Australia (dos estados)",
+  "categoria": "Fallo real",
+  "anecdota": "En la madrugada del 1 de enero de 2000, las máquinas que validan los billetes en los autobuses de dos estados australianos dejaron de funcionar. La BBC lo recogió como uno de los problemas menores causados por el Efecto 2000: fue un fallo cotidiano y visible, pero sin consecuencias graves para los pasajeros.",
+  "importancia": "Muchos programas guardaban el año con solo dos cifras, de modo que «2000» se confundía con «1900». Los sistemas grandes (banca, aviación, energía) se habían revisado a fondo, pero quedaban equipos pequeños y olvidados, como las máquinas de los autobuses, que fallaron igualmente. Demuestra que los fallos de software aparecen a menudo en los sistemas menos vigilados.",
+  "fuente": "BBC News, «Minor bug problems arise», 1 de enero de 2000: http://news.bbc.co.uk/hi/english/sci/tech/newsid_586000/586620.stm",
+  "autor": "ian67115"
+}
