@@ -1,0 +1,10 @@
+{
+  "titulo": "El fallo del sistema de archivo de mensajes de la Guardia Costera en el año bisiesto 2000",
+  "fecha": "29 de febrero de 2000",
+  "lugar": "Estados Unidos (Guardia Costera)",
+  "categoria": "Trabajo técnico",
+  "anecdota": "El sistema de procesamiento de mensajes de la Guardia Costera de Estados Unidos sufrió un problema en su módulo de archivo relacionado con el cambio de fecha. La organización tuvo que utilizar un sistema alternativo mientras solucionaba el fallo.",
+  "importancia": "Este caso demuestra que los problemas informáticos del Efecto 2000 no terminaron el 1 de enero. También era necesario comprobar que los sistemas reconocieran correctamente el 29 de febrero de 2000, al ser un año bisiesto.",
+  "fuente": "Wired: Leap Day Had Its Glitches - https://www.wired.com/2000/03/leap-day-had-its-glitches/",
+  "autor": "MECHIAno"
+}
