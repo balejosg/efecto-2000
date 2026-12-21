@@ -1,0 +1,10 @@
+{
+  "titulo": "Las máquinas de billetes de autobús que dejaron de funcionar en Australia al llegar el año 2000",
+  "fecha": "1 de enero de 2000 (aproximado)",
+  "lugar": "Australia (autobuses de dos estados)",
+  "categoria": "Fallo real",
+  "anecdota": "En Australia, las máquinas validadoras de billetes de autobús de dos estados no pudieron funcionar al pasar al año 2000. Eran equipos pequeños, nada críticos, pero también guardaban el año con dos cifras, una herencia de cuando la memoria era cara: el «00» se interpretó como 1900 y la máquina dejó de hacer su trabajo. No hubo heridos ni daños graves, solo una molestia puntual para los usuarios de esos autobuses.",
+  "importancia": "Sirve como prueba de que el temido «apocalipsis informático» no ocurrió y de que las fallas reales quedaron en molestias puntuales. También recuerda que el software frágil suele esconderse en los rincones que nadie audita: los equipos pequeños y olvidados fallan igual, aunque la banca, la aviación y la energía se revisen a fondo durante años.",
+  "fuente": "Wikipedia, «Problema del año 2000»: https://es.wikipedia.org/wiki/Problema_del_a%C3%B1o_2000",
+  "autor": "kinglemon22"
+}
